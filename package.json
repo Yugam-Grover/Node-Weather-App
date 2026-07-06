@@ -4,7 +4,8 @@
   "description": "",
   "main": "1-json.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node webServer.js",
+    "dev": "nodemon webServer.js -e js,hbs"
   },
   "keywords": [],
   "author": "",
@@ -14,5 +15,8 @@
     "express": "^5.2.1",
     "hbs": "^4.2.1",
     "request": "^2.88.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
